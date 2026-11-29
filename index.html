@@ -199,7 +199,7 @@ $('next').onclick=advance;
 $('save').onclick=()=>{try{localStorage.setItem('nova',JSON.stringify(G));say('Game saved.','good')}catch(e){say('This browser blocked saving.','bad')}render()};
 $('load').onclick=()=>{try{const s=JSON.parse(localStorage.getItem('nova'));if(!s){say('No saved game found.','bad')}else{G=s;fx=[];$('level').value=G.level;$('banner').hidden=true;$('end').hidden=true;say('Game loaded.','good');check()}}catch(e){say('The saved game could not be read.','bad')}render()};
 addEventListener('keydown',e=>{if(e.code==='Space'&&!/BUTTON|SELECT|INPUT|SUMMARY/.test(e.target.tagName)){e.preventDefault();advance()}});
-const ROLES=['Engineer','Medic','Scientist','XenoBiologist','Android'],DEF=['Rafi','Tasnim','Nabila','Arif','UNIT-X'];
+const ROLES=['Engineer','Medic','Scientist','XenoBiologist','Android'],DEF=['Barisha','Rijojty','Humaira ','Sihab','Refat'];
 let NAMES=[...DEF];
 try{const n=JSON.parse(localStorage.getItem('novaNames'));if(Array.isArray(n)&&n.length===5)NAMES=n.map(String)}catch(e){}
 ROLES.forEach((r,i)=>{const l=document.createElement('label'),n=document.createElement('input');l.textContent=r+' ';n.id='name'+i;n.value=NAMES[i];n.maxLength=14;
